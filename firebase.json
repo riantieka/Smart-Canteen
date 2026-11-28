@@ -1,0 +1,54 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "smart-canteen-93d4f",
+          "appId": "1:1092466480757:android:424e6f13b5d2732be68a3c",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "smart-canteen-93d4f",
+          "configurations": {
+            "android": "1:1092466480757:android:424e6f13b5d2732be68a3c",
+            "ios": "1:1092466480757:ios:5db8c091969c14e0e68a3c",
+            "macos": "1:1092466480757:ios:5db8c091969c14e0e68a3c",
+            "web": "1:1092466480757:web:fed5f3416a5edfe5e68a3c",
+            "windows": "1:1092466480757:web:2be4f3c03b074cdae68a3c"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ],
+      "predeploy": [
+        "npm --prefix \"$RESOURCE_DIR\" run lint"
+      ]
+    }
+  ],
+  "emulators": {
+  "functions": {
+    "port": 5001
+  },
+  "firestore": {
+    "port": 8080
+  },
+  "ui": {
+    "enabled": true
+  },
+  "singleProjectMode": true
+}
+}
